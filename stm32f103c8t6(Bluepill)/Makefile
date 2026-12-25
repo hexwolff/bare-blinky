@@ -6,7 +6,7 @@ all :
     -ffunction-sections -fdata-sections \
     -Wall -Wextra -Og -g3 \
     -nostdlib \
-    -T linkerstm32.ld \
+    -T linker.ld \
     -Wl,-Map=firmware.map \
     -Wl,--gc-sections \
     -Wl,--print-memory-usage \
